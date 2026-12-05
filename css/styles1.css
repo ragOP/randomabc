@@ -33,6 +33,7 @@
 body.articlePage,
 body.today {
     padding-bottom: 72px !important;
+    overflow-x: hidden !important;
 }
 
 /* Global safety for framework layouts that hardcode widths */
@@ -46,10 +47,111 @@ body.today {
 .styles_gridContainer__1qNsS,
 .layout-grid-container,
 .article_article__1bqG5,
-.article {
+.article,
+#__next,
+.gridGuides {
     width: 100% !important;
     max-width: 100% !important;
     overflow-x: clip;
+}
+
+/* Kill broken TODAY CSS grid offsets */
+.article-hero--fixed,
+.article-hero--fixed .article-hero__bg-container,
+.article-hero--fixed .article-hero__header,
+.article-hero--fixed .article-hero__media-holder {
+    display: block !important;
+    width: 100% !important;
+    max-width: 920px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    float: none !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    grid-template-columns: none !important;
+}
+
+.article-hero--fixed .article-hero__unibrow-grid,
+.article-hero--fixed .article-hero-headline,
+.article-hero--fixed .article-hero__media-container,
+.article-hero--fixed .article-hero__video {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+    position: relative !important;
+    left: auto !important;
+    grid-column: auto !important;
+}
+
+.article-hero--fixed .article-hero__headline {
+    max-width: 100% !important;
+    font-size: clamp(1.6rem, 3.4vw, 2.75rem) !important;
+    line-height: 1.2 !important;
+    margin: 0.35rem 0 1rem !important;
+}
+
+.article-hero--fixed .article-hero__video img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 220px !important;
+    object-fit: cover !important;
+    aspect-ratio: 16 / 4 !important;
+    border-radius: 2px;
+}
+
+/* Article body + sidebar: readable two-column on desktop, stack on tablet */
+.article-body .styles_gridContainer__1qNsS,
+.article-body__grid--container {
+    display: block !important;
+    width: 100% !important;
+    max-width: 1170px !important;
+    margin: 0 auto !important;
+    padding: 0 16px !important;
+}
+
+.article-body__last-section {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 320px);
+    gap: 28px;
+    align-items: start;
+    width: 100% !important;
+}
+
+.article-body__last-section > .styles_body__1uzzK,
+.article-body__last-section > .styles_rightRail__2Yu8p {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: relative !important;
+    left: auto !important;
+}
+
+.article-body__section:not(.article-body__last-section) {
+    width: 100% !important;
+    max-width: 920px !important;
+    margin: 0 auto !important;
+}
+
+@media (max-width: 980px) {
+    .article-body__last-section {
+        grid-template-columns: 1fr !important;
+    }
+
+    .styles_rightRail__2Yu8p,
+    .article-body__right-rail,
+    .sidebar.hidden-mobile {
+        display: block !important;
+    }
 }
 
 @media (max-width: 768px) {
@@ -58,7 +160,18 @@ body.today {
         font-size: 16px;
     }
 
-    /* Stack article + sidebar cleanly on phones */
+    .article-hero--fixed,
+    .article-hero--fixed .article-hero__header,
+    .article-hero--fixed .article-hero__media-holder {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+    }
+
+    .article-hero--fixed .article-hero__video img {
+        max-height: 120px !important;
+        aspect-ratio: 16 / 5 !important;
+    }
+
     .article-body__last-section {
         display: block !important;
     }
@@ -68,21 +181,8 @@ body.today {
         width: 100% !important;
         max-width: 100% !important;
         float: none !important;
-        margin-left: 0 !important;
-        margin-right: 0 !important;
-        padding-left: 0 !important;
-        padding-right: 0 !important;
-    }
-
-    .article-hero__unibrow-grid,
-    .article-hero-headline,
-    .article-hero__media-container {
-        width: 100% !important;
-        max-width: 100% !important;
-        grid-column: 1 / -1 !important;
-        margin-left: 0 !important;
-        padding-left: 0 !important;
-        padding-right: 0 !important;
+        margin: 0 0 20px !important;
+        padding: 0 !important;
     }
 
     .layout-grid-item {
