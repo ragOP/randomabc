@@ -205,10 +205,10 @@
       .article-hero__media-container img {
          width: 100%;
          height: auto;
-         max-height: 280px;
+         max-height: 160px;
          object-fit: cover;
          object-position: center;
-         aspect-ratio: 16 / 5;
+         aspect-ratio: 21 / 4;
       }
 
       .article-body__content img,
@@ -220,7 +220,7 @@
          width: 100%;
          max-width: 100%;
          height: auto;
-         object-fit: cover;
+         object-fit: contain;
          border-radius: 4px;
       }
 
@@ -232,14 +232,10 @@
       .article-body__content > div[align="center"] img {
          width: 100%;
          max-width: 720px;
+         max-height: none;
          margin: 0 auto;
-         aspect-ratio: 4 / 3;
-         object-fit: cover;
-      }
-
-      .article-body__content > div[align="center"] img[src*="offer"] {
-         aspect-ratio: 16 / 9;
-         max-height: 420px;
+         aspect-ratio: auto;
+         object-fit: contain;
       }
 
       .week > a {
@@ -248,17 +244,19 @@
       }
 
       .week > a > img {
-         aspect-ratio: 16 / 9;
-         max-height: 360px;
+         aspect-ratio: auto;
+         max-height: none;
          margin: 0 auto 8px;
+         object-fit: contain;
       }
 
       .sidebar .week > a > img,
       .sidebar .week img {
-         aspect-ratio: 4 / 3;
-         max-height: 220px;
+         aspect-ratio: auto;
+         max-height: 280px;
          width: 100%;
-         object-fit: cover;
+         object-fit: contain;
+         background: #f3f3f3;
       }
 
       .revival-box2 img,
@@ -628,8 +626,8 @@
          }
 
          .article-body__content > div[align="center"] img {
-            aspect-ratio: 4 / 3;
-            max-height: 280px;
+            aspect-ratio: auto;
+            max-height: none;
          }
 
          .week {
@@ -638,8 +636,8 @@
          }
 
          .week > a > img {
-            aspect-ratio: 16 / 10;
-            max-height: 220px;
+            aspect-ratio: auto;
+            max-height: none;
          }
 
          .week p {

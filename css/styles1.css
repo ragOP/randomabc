@@ -101,9 +101,10 @@ body.today {
     width: 100% !important;
     max-width: 100% !important;
     height: auto !important;
-    max-height: 220px !important;
+    max-height: 160px !important;
     object-fit: cover !important;
-    aspect-ratio: 16 / 4 !important;
+    object-position: center !important;
+    aspect-ratio: 21 / 4 !important;
     border-radius: 2px;
 }
 
