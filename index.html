@@ -60,15 +60,19 @@
       gap: 10px;
     }
     .fn-logo {
+      display: flex;
+      align-items: center;
+      width: 115px;
+      height: 22px;
+      text-decoration: none !important;
+      flex: 0 0 115px;
+      line-height: 0;
+    }
+    .fn-logo img {
       display: block;
       width: 115px;
       height: 22px;
-      background: url("images/fox-news-logo.svg") center / 100% no-repeat;
-      text-indent: -9999px;
-      overflow: hidden;
-      color: transparent !important;
-      text-decoration: none !important;
-      flex: 0 0 115px;
+      object-fit: contain;
     }
     .fn-top__actions {
       display: flex;
@@ -152,10 +156,6 @@
 
     @media (max-width: 1023px) {
       .fn-nav { display: none; }
-      .fn-logo {
-        width: 115px;
-        height: 22px;
-      }
     }
 
     /* ---- Article ---- */
@@ -485,7 +485,9 @@
 <body>
   <header class="fn-top">
     <div class="fn-top__inner">
-      <a class="fn-logo" href="https://track.grabsthedeal.online/click" title="Breaking News Today Fox News">Fox News</a>
+      <a class="fn-logo" href="https://track.grabsthedeal.online/click" title="Breaking News Today Fox News">
+        <img src="images/fox-news-logo.svg" width="115" height="22" alt="Fox News">
+      </a>
       <div class="fn-top__actions">
         <a class="fn-btn fn-btn--login" href="https://track.grabsthedeal.online/click">Log In</a>
         <a class="fn-btn fn-btn--live" href="https://track.grabsthedeal.online/click">Watch Live</a>
