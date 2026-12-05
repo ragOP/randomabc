@@ -208,9 +208,8 @@
     .masthead {
       margin: 0 0 22px;
       width: 100%;
-      max-height: 180px;
-      object-fit: cover;
-      object-position: center;
+      height: auto;
+      display: block;
       border-radius: 2px;
     }
     .article p { margin: 0 0 1.1em; }
@@ -465,7 +464,6 @@
     @media (max-width: 720px) {
       .fn-top__inner { padding: 0 8px 0 12px; }
       .article { padding-top: 18px; }
-      .masthead { max-height: 120px; }
       .revival {
         flex-direction: column;
         align-items: center;
