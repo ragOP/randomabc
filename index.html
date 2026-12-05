@@ -22,108 +22,56 @@
    <link rel="stylesheet" href="css/13f6e3125cba01b4c292.css" data-n-p="">
 
    <style>
-      *,
-      *::before,
-      *::after {
-         box-sizing: border-box;
-      }
-
-      html {
-         -webkit-text-size-adjust: 100%;
-         overflow-x: hidden;
-      }
-
-      body {
-         overflow-x: hidden;
-         padding-bottom: 72px;
-         margin: 0;
-      }
-
-      img {
-         max-width: 100%;
-         height: auto;
-         display: block;
-         vertical-align: middle;
-      }
-
       .header {
          display: block;
-         padding: 12px 0 0 !important;
+         padding: 15px 0px 0px !important;
          box-sizing: border-box;
          background-color: #fff;
       }
 
-      .header .container {
-         display: flex;
-         align-items: center;
-         justify-content: space-between;
-         gap: 16px;
-         flex-wrap: nowrap;
-      }
-
       .header .header-left {
-         flex: 0 0 auto;
-         width: auto;
-         max-width: 280px;
+         width: 15%;
          vertical-align: middle;
-         padding: 0 8px;
-      }
-
-      .site-logo {
-         display: inline-flex;
-         align-items: center;
-         text-decoration: none !important;
-         background: #c41e3a;
-         padding: 8px 14px;
-         line-height: 1;
-         white-space: nowrap;
-      }
-
-      .site-logo__text {
-         color: #fff;
-         font-family: Georgia, "Times New Roman", serif;
-         font-weight: 700;
-         font-size: clamp(14px, 2.2vw, 22px);
-         letter-spacing: 0.04em;
-         text-transform: uppercase;
+         padding: 0 15px;
+         box-sizing: border-box;
       }
 
       .inl {
          display: inline-block;
          vertical-align: top;
+         * display: inline;
+         zoom: 1;
       }
 
       .header .header-right {
-         flex: 1 1 auto;
-         width: auto;
+         width: 60%;
+      }
+
+      .header .header-right {
          vertical-align: middle;
-         padding: 0 12px;
-         text-align: right;
+         padding: 0 20px 0 50px;
+         box-sizing: border-box;
       }
 
       .header-subs {
-         flex: 0 0 auto;
-         width: auto;
+         width: 20%;
          text-align: right;
          vertical-align: middle;
       }
 
       .header .header-right ul {
-         display: flex;
-         flex-wrap: wrap;
-         justify-content: flex-end;
-         gap: 8px 18px;
-         margin: 0;
-         padding: 0;
-         list-style: none;
+         display: block;
+         margin: 0 0;
+         padding: 0 0;
       }
 
       .header .header-right ul li {
          display: inline-block;
-         margin: 0;
-         padding: 0;
-         font-size: 16px;
-         line-height: 1.2;
+         margin: 0 0;
+         padding: 0 20px;
+         box-sizing: border-box;
+         font-size: 20px;
+         line-height: 25px;
          text-transform: uppercase;
       }
 
@@ -132,14 +80,14 @@
       }
 
       .header .header-right ul li a.active {
-         color: #c41e3a;
+         color: #F73C7F;
          font-weight: bold;
       }
 
       .header-subs p {
          display: block;
-         margin: 0;
-         font-size: 16px;
+         margin: 0 0;
+         font-size: 20px;
          text-transform: uppercase;
          font-weight: bold;
       }
@@ -149,29 +97,31 @@
       }
 
       .article-hero__container:before {
-         display: none !important;
+         display: none;
+      }
+
+      .header .header-left img {
+         display: block;
+         width: 100%;
       }
 
       .header hr {
          display: block;
          border: none;
-         height: 3px;
-         margin: 12px 0 0;
-         background-color: #c41e3a;
-         background-image: none;
+         height: 2px;
+         margin: 20px 0 0;
+         background-color: #F27124;
+         background-image: linear-gradient(to left, rgba(190, 0, 153, 100%), rgba(242, 113, 36, 100%));
       }
 
       #hfs-header {
          position: relative;
          background: #fff;
-         z-index: 20;
       }
 
       .container {
-         width: 100%;
-         max-width: 1170px;
+         width: 1170px;
          margin: 0 auto !important;
-         padding: 0 16px;
       }
 
       a.get-my {
@@ -180,6 +130,8 @@
          background-color: #ef432d;
          border-color: #bf3624;
          border-radius: 12px;
+         -moz-border-radius: 12px;
+         -webkit-border-radius: 12px;
          cursor: pointer;
       }
 
@@ -188,202 +140,64 @@
          display: block;
          font-size: 16px;
          padding: 15px 5px;
+         border-color: #f47b6c;
          border-radius: 12px;
+         -moz-border-radius: 12px;
+         -webkit-border-radius: 12px;
          text-shadow: none;
+         -moz-text-shadow: none;
+         -webkit-text-shadow: none;
       }
 
-      /* ---- Image aspect / media fixes ---- */
-      .article-hero__media-holder,
-      .article-hero__media-container,
-      .article-hero__video {
-         width: 100%;
+      img {
          max-width: 100%;
-         overflow: hidden;
-      }
-
-      .article-hero__video img,
-      .article-hero__media-container img {
-         width: 100%;
-         height: auto;
-         max-height: 160px;
-         object-fit: cover;
-         object-position: center;
-         aspect-ratio: 21 / 4;
-      }
-
-      .article-body__content img,
-      .article-body__content a > img,
-      .week > a > img,
-      .week img,
-      .offer1 img.img-responsive,
-      .offer1 a > img {
-         width: 100%;
-         max-width: 100%;
-         height: auto;
-         object-fit: contain;
-         border-radius: 4px;
-      }
-
-      .article-body__content > div[align="center"] {
-         margin: 24px 0;
-         width: 100%;
-      }
-
-      .article-body__content > div[align="center"] img {
-         width: 100%;
-         max-width: 720px;
-         max-height: none;
-         margin: 0 auto;
-         aspect-ratio: auto;
-         object-fit: contain;
-      }
-
-      .week > a {
-         display: block;
-         width: 100%;
-      }
-
-      .week > a > img {
-         aspect-ratio: auto;
-         max-height: none;
-         margin: 0 auto 8px;
-         object-fit: contain;
-      }
-
-      .sidebar .week > a > img,
-      .sidebar .week img {
-         aspect-ratio: auto;
-         max-height: 280px;
-         width: 100%;
-         object-fit: contain;
-         background: #f3f3f3;
-      }
-
-      .revival-box2 img,
-      .revival-box2 a > img {
-         max-width: 100%;
-         height: auto;
-         margin-left: auto;
-         margin-right: auto;
-      }
-
-      .revival-box2 a > img[src*="ab.png"],
-      .offer1 a > img[src*="ab.png"],
-      img[src="./ab.png"],
-      img[src="ab.png"] {
-         width: auto !important;
-         max-width: min(100%, 280px) !important;
-         max-height: 360px !important;
-         height: auto !important;
-         aspect-ratio: 9 / 16;
-         object-fit: contain;
-         margin: 12px auto;
-      }
-
-      .revival-box .col img.rev,
-      .revival-box .col a > img {
-         width: 100%;
-         max-width: 220px;
-         max-height: 220px;
-         aspect-ratio: 1 / 1;
-         object-fit: contain;
-         margin: 0 auto;
-      }
-
-      .revival-box img.button,
-      .revival-box2 img.button,
-      img.button {
-         width: auto !important;
-         max-width: 100% !important;
-         max-height: 64px !important;
-         height: auto !important;
-         aspect-ratio: auto !important;
-         object-fit: contain;
-         margin: 10px auto !important;
-      }
-
-      .article-byline__image img {
-         width: 72px !important;
-         height: 72px !important;
-         border-radius: 50%;
-         object-fit: cover;
-         aspect-ratio: 1 / 1;
-      }
-
-      .comments .comment-pic {
-         flex: 0 0 55px;
-         width: 55px !important;
-         max-width: 55px;
-      }
-
-      .comments .comment-pic img {
-         width: 55px !important;
-         height: 55px !important;
-         border-radius: 50%;
-         object-fit: cover;
-         aspect-ratio: 1 / 1;
-      }
-
-      .comments .comment-text {
-         flex: 1 1 auto;
-         width: auto !important;
-         min-width: 0;
       }
 
       .offer1 p {
          margin: 0 0 20px 0;
          line-height: 26px;
-         overflow-wrap: anywhere;
-         word-break: break-word;
       }
 
       .offer1 p.update {
          border: 1px dotted #000;
          background: #EFFFF7;
-         padding: 8px 12px;
+         padding: 4px 9px;
       }
 
       .offer1 .revival-box {
          margin-left: 0;
          margin-right: 0;
          border: 1px solid #ccc;
-         padding: 20px;
+         padding: 25px 30px;
          margin-bottom: 15px;
          display: flex;
          align-items: center;
-         gap: 20px;
-         flex-wrap: wrap;
       }
 
       .revival-box .col {
-         flex: 0 0 180px;
-         margin-right: 0;
-         max-width: 100%;
+         flex: 0 0 33%;
+         margin-right: 20px;
       }
 
       .revival-box .col:nth-child(2) {
-         flex: 1 1 280px;
+         flex: 1;
          margin-right: 0;
-         min-width: 0;
       }
 
       .comments {
          display: block;
-         margin: 20px 0 90px;
-         font-size: 16px;
-         width: 100%;
-         max-width: 100%;
-         overflow: hidden;
+         margin: 20px 0px;
+         font-size: 0px;
       }
 
       .comments .comments-inner {
-         padding: 0;
+         padding: 0px 0px;
       }
 
-      .comments .comments-inner > h1 {
+      .comments .comments-inner h1 {
          display: block;
-         margin: 10px 0;
-         padding: 0 0 5px;
+         margin: 10px 0px;
+         padding: 0px 0px 5px;
          border-bottom: 2px solid #006598;
          color: #006598 !important;
          font-size: 20px !important;
@@ -392,51 +206,63 @@
       }
 
       .comments .comments-inner .comment-box {
-         margin: 20px 0;
-         display: flex;
-         align-items: flex-start;
-         gap: 12px;
-         padding: 0 0 20px;
+         margin: 20px 0px;
+         display: block;
+         padding: 0px 0px 20px;
          border-bottom: 1px solid #d9d9d9;
-         width: 100%;
+      }
+
+      .comments .comments-inner .comment-box .comment-pic {
+         width: 55px;
       }
 
       .comment-box {
          display: flex;
       }
 
+      .inl {
+         display: inline-block;
+         vertical-align: top;
+         zoom: 1;
+      }
+
+      .comments .comments-inner .comment-box .comment-text {
+         width: 80%;
+      }
+
       .comments .comments-inner .comment-box .comment-text .comment-text-inner {
-         padding: 0 0 0 4px;
+         padding: 0px 20px;
       }
 
       .comments .comments-inner .comment-box .comment-text .comment-text-inner h1 {
          display: block;
-         margin: 2px 0 0 !important;
+         margin: 2px 0px 0px !important;
          font-size: 15px !important;
-         line-height: 1.3 !important;
+         line-height: 16px !important;
          border: none !important;
-         text-align: left;
          text-transform: none !important;
+         text-align: left;
+         text-transform: none;
          font-weight: bold;
          color: #006598;
+         font-family: inherit;
          font-family: 'Open Sans', sans-serif !important;
       }
 
       .comments .comments-inner .comment-box .comment-text .comment-text-inner p {
          display: block;
-         margin: 6px 0 0 !important;
-         padding: 0;
+         margin: 0px 0px !important;
+         padding: 0px 0px;
          font-size: 14px !important;
-         line-height: 1.45 !important;
+         line-height: 16px !important;
          font-family: 'Open Sans', sans-serif;
-         overflow-wrap: anywhere;
       }
 
       .comments .comments-inner .comment-box .comment-text .comment-text-inner h2 {
          display: block;
-         margin: 10px 0 0 !important;
+         margin: 10px 0px 0px !important;
          font-size: 13px !important;
-         line-height: 1.3 !important;
+         line-height: 13px !important;
          text-align: left;
          text-transform: none;
          color: #57585a;
@@ -446,33 +272,32 @@
       .comments .comments-inner .comment-box .comment-text .comment-text-inner h2 span {
          color: #006598 !important;
          border: none;
-         background: none;
-         padding: 0;
+         background-color: transparent;
+         background-image: none;
+         padding: 0px 0px;
          display: inline-block;
          font-weight: normal !important;
       }
 
       .week {
-         margin: 28px 0;
-         padding: 16px;
+         margin: 40px 0px;
+         padding: 10px 20px 20px;
          box-sizing: border-box;
          border: 1px solid #CBCBCB;
          background-color: #F7F7F7;
-         box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
-         overflow: hidden;
+         box-shadow: 0 5px 5px #707070;
       }
 
       .week p {
          display: block;
-         margin: 16px 0 0;
-         padding: 16px;
+         margin: 20px 0 0;
+         padding: 20px;
          box-sizing: border-box;
-         font-size: clamp(15px, 2.5vw, 18px);
-         line-height: 1.55;
+         font-size: 18px;
+         line-height: 28px;
          border: 2px solid #ED7F24;
-         border-radius: 16px;
+         border-radius: 30px;
          font-family: 'Montserrat', sans-serif;
-         overflow-wrap: anywhere;
       }
 
       .week p span {
@@ -481,118 +306,88 @@
          font-weight: bold;
       }
 
+      .pulse {
+         animation-name: pulse;
+         -webkit-animation-name: pulse;
+         animation-duration: 1.5s;
+         -webkit-animation-duration: 1.5s;
+         animation-iteration-count: infinite;
+         -webkit-animation-iteration-count: infinite;
+      }
+
+      @keyframes pulse {
+         0% {
+            transform: scale(0.9);
+            opacity: 0.9;
+         }
+
+         50% {
+            transform: scale(1);
+            opacity: 1;
+         }
+
+         100% {
+            transform: scale(0.9);
+            opacity: 0.9;
+         }
+      }
+
+      @-webkit-keyframes pulse {
+         0% {
+            -webkit-transform: scale(0.95);
+            opacity: 0.7;
+         }
+
+         50% {
+            -webkit-transform: scale(1);
+            opacity: 1;
+         }
+
+         100% {
+            -webkit-transform: scale(0.95);
+            opacity: 0.7;
+         }
+      }
+
       .sidebar h1 {
          display: block;
-         margin: 0;
+         margin: 0 0;
          padding: 10px 0;
          box-sizing: border-box;
          border-bottom: 1px solid #ED8023;
          color: #8E8E8E;
-         font-size: clamp(20px, 3vw, 28px);
+         font-size: 30px;
          text-transform: uppercase;
       }
 
       .revival-box2 {
-         margin: 0 0 15px;
+         margin-left: 0;
+         margin-right: 0;
          border: 1px solid #ccc;
          background: #f5f9fa;
-         padding: 12px;
+         padding: 10px 10px 10px 10px;
+         margin-bottom: 15px;
          text-align: center;
-         overflow: hidden;
-      }
-
-      .article-hero__container {
-         overflow: visible;
       }
 
       .article-hero__container .article-hero__header {
-         padding-top: 12px;
-         position: relative;
-         z-index: 1;
-         overflow: visible;
-      }
-
-      .article-hero__headline {
-         overflow-wrap: anywhere;
-         word-break: break-word;
-         line-height: 1.2 !important;
-         padding-top: 0.15em;
-      }
-
-      .article-body,
-      .article-body__content,
-      .styles_body__1uzzK,
-      .article-body__section {
-         max-width: 100%;
-         overflow-wrap: anywhere;
-      }
-
-      .article-body__content p,
-      .article-body__content h2 {
-         overflow-wrap: anywhere;
-         word-break: break-word;
-      }
-
-      .layout-grid-container,
-      .article-hero__bg-container,
-      .article-hero__media-holder {
-         max-width: 100%;
-      }
-
-      .pulse {
-         animation-name: pulse;
-         animation-duration: 1.5s;
-         animation-iteration-count: infinite;
-      }
-
-      @keyframes pulse {
-         0% { transform: scale(0.95); opacity: 0.9; }
-         50% { transform: scale(1); opacity: 1; }
-         100% { transform: scale(0.95); opacity: 0.9; }
-      }
-
-      @media (max-width: 1024px) {
-         .styles_rightRail__2Yu8p,
-         .article-body__right-rail {
-            width: 100% !important;
-            max-width: 100% !important;
-            float: none !important;
-            display: block !important;
-            margin: 24px 0 0 !important;
-         }
-
-         .article-body__last-section,
-         .styles_body__1uzzK {
-            width: 100% !important;
-            max-width: 100% !important;
-         }
+         padding-top: 0;
       }
 
       @media (max-width: 768px) {
          .container {
             width: 100%;
-            max-width: 100%;
-            padding: 0 14px;
-         }
-
-         .header .container {
-            flex-wrap: wrap;
-            gap: 10px;
+            padding: 0 20px;
          }
 
          .header .header-left {
-            max-width: 100%;
+            width: 25%;
          }
 
          .header .header-right {
-            width: 100%;
+            width: 69%;
+            text-align: right;
             padding: 0;
-            text-align: left;
-         }
-
-         .header .header-right ul {
-            justify-content: flex-start;
-            gap: 10px 14px;
          }
 
          .hidden-mobile {
@@ -601,73 +396,17 @@
 
          .header .header-right ul li {
             font-size: 12px;
-            line-height: 1.2;
-            padding: 0;
-         }
-
-         .site-logo {
-            padding: 7px 10px;
+            line-height: 12px;
+            padding: 0 5px;
          }
 
          .article-hero__container .article-hero__header {
             position: relative;
-            padding: 1rem 0.75rem;
+            padding: 1rem 1.25rem 1rem;
          }
 
          .article-hero__media-holder:not(:empty) {
-            margin-bottom: 14px;
-            padding: 0 0.75rem;
-         }
-
-         .article-hero__video img,
-         .article-hero__media-container img {
-            max-height: 160px;
-            aspect-ratio: 16 / 6;
-         }
-
-         .article-body__content > div[align="center"] img {
-            aspect-ratio: auto;
-            max-height: none;
-         }
-
-         .week {
-            margin: 20px 0;
-            padding: 12px;
-         }
-
-         .week > a > img {
-            aspect-ratio: auto;
-            max-height: none;
-         }
-
-         .week p {
-            padding: 12px;
-            border-radius: 12px;
-            font-size: 15px;
-            line-height: 1.5;
-         }
-
-         .offer1 .revival-box {
-            flex-direction: column;
-            align-items: stretch;
-            padding: 16px;
-         }
-
-         .revival-box .col,
-         .revival-box .col:nth-child(2) {
-            flex: 1 1 100%;
-            width: 100%;
-         }
-
-         .comments {
-            margin-bottom: 100px;
-         }
-
-         .comments .comment-pic,
-         .comments .comment-pic img {
-            width: 44px !important;
-            height: 44px !important;
-            flex-basis: 44px;
+            margin-bottom: 18px;
          }
       }
 
@@ -680,13 +419,29 @@
             flex-direction: column;
             margin: 0 0 20px;
          }
-
-         img[src="./ab.png"],
-         img[src="ab.png"] {
-            max-width: min(100%, 220px) !important;
-            max-height: 300px !important;
-         }
       }
+
+      /* Match foxnewstoday.org responsive behavior */
+      html, body { overflow-x: hidden; }
+      img { max-width: 100%; height: auto; }
+      .comments .comment-pic img {
+         width: 55px;
+         height: 55px;
+         object-fit: cover;
+         border-radius: 50%;
+      }
+      .article-body__content img,
+      .week img,
+      .offer1 img {
+         max-width: 100%;
+         height: auto;
+      }
+      .revival-box2 img[src*="ab.png"],
+      img[src="./ab.png"] {
+         max-width: 100%;
+         height: auto;
+      }
+      body { padding-bottom: 60px; }
    </style>
 
    <link rel="stylesheet" href="css/styles1.css">
@@ -726,9 +481,9 @@
                
                <div class="header">
                   <div class="container">
-                     <div class="header-left inl"><a href="https://track.grabsthedeal.online/click" class="site-logo" aria-label="FOX NEWS TODAY">
-                           <span class="site-logo__text">FOX NEWS TODAY</span>
-                        </a></div>
+                     <div class="header-left inl"><a href="https://track.grabsthedeal.online/click">
+
+                           <img src="images/logo.png"> </a></div>
 
                      <div class="header-right inl">
                         <ul>
@@ -1044,23 +799,26 @@
                         <section class="mobile-banner__dots absolute bottom0 right0"></section>
                      </div>
                   </div>
-                  <section class="article-hero__container default article-hero--fixed" data-test="article-hero">
+                  <section class="article-hero__container default" data-test="article-hero">
                      <div class="article-hero__bg-container">
-                        <header class="article-hero__header mh0-print" data-test="article-hero__header">
-                           <aside class="article-hero__unibrow-grid">
+                        <header class="article-hero__header mh0-print layout-grid-container" data-test="article-hero__header">
+                           <aside class="article-hero__unibrow-grid layout-grid-item grid-col-2-xl">
                               <div class="unibrow articleTitleSection article-hero__tax-term"><a href="https://track.grabsthedeal.online/click"><span data-test="unibrow-text">Nation</span></a></div>
                            </aside>
-                           <div class="article-hero-headline">
+                           <div class="article-hero-headline layout-grid-item grid-col-10-xl">
                               <h1 class="article-hero__headline f8 f9-m fw3 mb3 mt0 publico-hed lh-title" data-test="article-hero__headline">Gun Owners Skip 90-Day County Wait After New At-Home Carry License Opens To All 50 States</h1>
                               
                            </div>
                         </header>
                      </div>
-                     <div class="article-hero__media-holder">
-                        <div class="article-hero__media-container">
+                     <div class="article-hero__media-holder layout-grid-container">
+                        <div class="article-hero__media-container layout-grid-item grid-col-10-xl grid-col-push-2-xl">
                            <div class="article-hero__video">
-                              <img src="images/imgTop.jpg" alt="FOX NEWS TODAY">
+
+                              <img src="images/imgTop.jpg">
+
                            </div>
+
                         </div>
                      </div>
                   </section>
