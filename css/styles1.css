@@ -14,11 +14,13 @@
     z-index: 1000;
     white-space: nowrap;
     text-align: center;
+    box-sizing: border-box;
 }
 
 @media (max-width: 768px) {
     .floating-button {
         border-radius: 0;
+        padding: 14px 12px;
     }
 
     .container {
