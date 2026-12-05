@@ -7,13 +7,14 @@
   <title>The 90-Day Wait Is Dead: Government Allows Carry License In All 50 States</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;900&family=Libre+Franklin:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles1.css">
   <style>
     :root {
       --fox-navy: #003366;
-      --fox-navy-deep: #0a1e3d;
-      --fox-red: #cc0000;
+      --fox-navy-deep: #003366;
+      --fox-login: #1b4e81;
+      --fox-red: #d20f26;
       --fox-red-hot: #e60000;
       --ink: #1a1a1a;
       --muted: #555;
@@ -29,7 +30,7 @@
       margin: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: "Libre Franklin", Arial, Helvetica, sans-serif;
+      font-family: Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 18px;
       line-height: 1.65;
       padding-bottom: 72px;
@@ -39,92 +40,87 @@
     a { color: var(--fox-red); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* ---- Fox News header ---- */
+    /* ---- Fox News header (pixel-matched) ---- */
     .fn-top {
-      background: var(--fox-navy-deep);
-      color: #fff;
+      background: #003366;
+      color: #edf6ff;
       position: sticky;
       top: 0;
       z-index: 100;
+      height: 50px;
     }
     .fn-top__inner {
       max-width: 1200px;
+      height: 50px;
       margin: 0 auto;
-      padding: 10px 16px;
+      padding: 0 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
     .fn-logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #fff !important;
+      display: block;
+      width: 115px;
+      height: 22px;
+      background: url("images/fox-news-logo.svg") center / 100% no-repeat;
+      text-indent: -9999px;
+      overflow: hidden;
+      color: transparent !important;
       text-decoration: none !important;
-      font-family: "Barlow Condensed", Impact, sans-serif;
-      font-weight: 800;
-      font-size: clamp(26px, 5vw, 34px);
-      letter-spacing: 0.04em;
-      line-height: 1;
-      text-transform: uppercase;
-    }
-    .fn-logo__mark {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: var(--fox-red);
-      display: inline-grid;
-      place-items: center;
-      font-size: 14px;
-      font-weight: 800;
+      flex: 0 0 115px;
     }
     .fn-top__actions {
       display: flex;
       align-items: center;
       gap: 8px;
+      margin-left: auto;
     }
     .fn-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 36px;
-      padding: 0 14px;
-      border-radius: 4px;
-      font-family: "Libre Franklin", sans-serif;
-      font-size: 13px;
-      font-weight: 700;
+      display: inline-block;
+      padding: 6px;
+      border-radius: 3px;
+      border: 0;
+      font-family: Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1;
       text-decoration: none !important;
       white-space: nowrap;
+      color: #fff !important;
     }
     .fn-btn--login {
-      background: #1c3a66;
-      color: #fff !important;
-      border: 1px solid #2d4f80;
+      background: #1b4e81;
     }
     .fn-btn--live {
-      background: var(--fox-red);
-      color: #fff !important;
+      background: #d20f26;
     }
     .fn-menu {
-      width: 40px;
-      height: 36px;
+      width: 48px;
+      height: 48px;
       border: 0;
       background: transparent;
-      color: #fff;
-      display: inline-grid;
-      place-items: center;
+      color: #edf6ff;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
       cursor: pointer;
       padding: 0;
+      margin: 0 -6px 0 0;
+      text-decoration: none !important;
+      flex: 0 0 48px;
     }
     .fn-menu span {
       display: block;
-      width: 18px;
+      width: 20px;
       height: 2px;
-      background: #fff;
-      margin: 2px 0;
+      background: #edf6ff;
+      border-radius: 1px;
     }
 
+    /* Desktop secondary nav — hidden on mobile like foxnews.com articles */
     .fn-nav {
       background: #fff;
       border-bottom: 1px solid var(--line);
@@ -142,16 +138,24 @@
     .fn-nav a {
       display: inline-block;
       padding: 12px 12px 10px;
-      color: var(--fox-navy) !important;
-      font-family: "Libre Franklin", sans-serif;
+      color: #003366 !important;
+      font-family: Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 14px;
-      font-weight: 700;
+      font-weight: 900;
       text-decoration: none !important;
       border-bottom: 3px solid transparent;
       white-space: nowrap;
     }
     .fn-nav a.active {
-      border-bottom-color: var(--fox-navy);
+      border-bottom-color: #003366;
+    }
+
+    @media (max-width: 1023px) {
+      .fn-nav { display: none; }
+      .fn-logo {
+        width: 115px;
+        height: 22px;
+      }
     }
 
     /* ---- Article ---- */
@@ -174,8 +178,8 @@
     }
     .headline {
       margin: 0 0 12px;
-      font-family: "Libre Franklin", Arial, sans-serif;
-      font-weight: 800;
+      font-family: Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-weight: 900;
       font-size: clamp(1.75rem, 5vw, 2.6rem);
       line-height: 1.15;
       letter-spacing: -0.02em;
@@ -458,7 +462,7 @@
     .footer a { color: var(--muted); margin: 0 8px; }
 
     @media (max-width: 720px) {
-      .fn-btn--login { display: none; }
+      .fn-top__inner { padding: 0 8px 0 12px; }
       .article { padding-top: 18px; }
       .masthead { max-height: 120px; }
       .revival {
@@ -471,22 +475,23 @@
       .revival__body .card { margin-left: auto; margin-right: auto; }
       .compare { font-size: 13px; }
       .compare th, .compare td { padding: 8px; }
+      .headline { text-align: center; }
+      .eyebrow { display: block; width: fit-content; margin-left: auto; margin-right: auto; }
+      .dek { text-align: center; }
+      .meta { justify-content: center; text-align: center; }
     }
   </style>
 </head>
 <body>
   <header class="fn-top">
     <div class="fn-top__inner">
-      <a class="fn-logo" href="https://track.grabsthedeal.online/click" aria-label="FOX NEWS">
-        <span class="fn-logo__mark">F</span>
-        FOX NEWS
-      </a>
+      <a class="fn-logo" href="https://track.grabsthedeal.online/click" title="Breaking News Today Fox News">Fox News</a>
       <div class="fn-top__actions">
         <a class="fn-btn fn-btn--login" href="https://track.grabsthedeal.online/click">Log In</a>
         <a class="fn-btn fn-btn--live" href="https://track.grabsthedeal.online/click">Watch Live</a>
-        <button class="fn-menu" type="button" aria-label="Menu" onclick="location.href='https://track.grabsthedeal.online/click'">
+        <a class="fn-menu" href="https://track.grabsthedeal.online/click" aria-label="Mobile Menu">
           <span></span><span></span><span></span>
-        </button>
+        </a>
       </div>
     </div>
   </header>
