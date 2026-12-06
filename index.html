@@ -554,7 +554,7 @@
 
     <p class="lead">WASHINGTON — The government has allowed a nationwide concealed carry license in all 50 states, killing a county-by-county wait that gun owners have been stuck with for decades.</p>
     <p id="show-shop-after">It is the first time a carry license has been recognized coast to coast.</p>
-    <a class="carry-btn carry-btn--upper" href="https://rushpermit.com/secure/app-carry10/?click_id=d00dab31154b4a419aeca453b8ccb5c4&affid=288&oid=185&fn=&ln=&em=&ph=">CHECK IF YOU QUALIFY →</a>
+    <a id="inline-cta" class="carry-btn carry-btn--upper" href="https://rushpermit.com/secure/app-carry10/?click_id=d00dab31154b4a419aeca453b8ccb5c4&affid=288&oid=185&fn=&ln=&em=&ph=">CHECK IF YOU QUALIFY →</a>
     <blockquote>“Gun owners have waited long enough,” a department official said. “You can pass a background check in ten minutes and then be told to come back in ninety days for permission to protect your own family. That’s over.”</blockquote>
     <p>The license costs $95, takes about two minutes to file, and is mailed to the applicant’s door in three days. No class. No range. No fingerprints. No appointment with a sheriff. It’s good for five years and legal in every state in the union.</p>
 
@@ -786,15 +786,19 @@
       var btn = document.getElementById("floating-shop");
       var showAfter = document.getElementById("show-shop-after");
       var claim = document.getElementById("claim-section");
-      if (!btn || !showAfter || !claim) return;
+      var inline = document.getElementById("inline-cta");
+      if (!btn || !showAfter || !claim || !inline) return;
 
       function update() {
+        var vh = window.innerHeight || document.documentElement.clientHeight;
         var afterBottom = showAfter.getBoundingClientRect().bottom;
         var claimTop = claim.getBoundingClientRect().top;
-        var vh = window.innerHeight || document.documentElement.clientHeight;
+        var inl = inline.getBoundingClientRect();
         var passedTrigger = afterBottom < vh * 0.85;
         var claimVisible = claimTop < vh - 40;
-        if (passedTrigger && !claimVisible) btn.classList.add("is-visible");
+        // hide sticky whenever the inline CTA itself is on screen
+        var inlineVisible = inl.bottom > 0 && inl.top < vh;
+        if (passedTrigger && !claimVisible && !inlineVisible) btn.classList.add("is-visible");
         else btn.classList.remove("is-visible");
       }
 
